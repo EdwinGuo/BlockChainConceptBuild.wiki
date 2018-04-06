@@ -9,3 +9,5 @@ Proof of Stake: Proof of stake is a different way to validate transactions based
 Unlike the proof-of-Work, where the algorithm rewards miners who solve mathematical problems with the goal of validating transactions and creating new blocks, with the proof of stake, the creator of a new block is chosen in a deterministic way, depending on its wealth, also defined as stake. This means that in the PoS system there is no block reward, so, the miners take the transaction fees. (Source)
 
 https://medium.com/@robertgreenfieldiv/explaining-proof-of-stake-f1eae6feb26f
+
+https://blockgeeks.com/guides/proof-of-work-vs-proof-of-stake/
