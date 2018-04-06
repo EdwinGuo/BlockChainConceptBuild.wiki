@@ -11,3 +11,7 @@ Unlike the proof-of-Work, where the algorithm rewards miners who solve mathemati
 https://medium.com/@robertgreenfieldiv/explaining-proof-of-stake-f1eae6feb26f
 
 https://blockgeeks.com/guides/proof-of-work-vs-proof-of-stake/
+
+An Outline of How the Ethereum Proof of Work Blockchain Mining System Works
+
+https://medium.com/@robertgreenfieldiv/an-outline-of-how-the-ethereum-proof-of-work-blockchain-mining-system-works-cd1488d63697
